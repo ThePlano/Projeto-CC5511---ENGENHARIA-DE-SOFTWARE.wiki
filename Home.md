@@ -1,2 +1,11 @@
-![i](https://github.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/blob/main/Diagrama%20sem%20nome.drawio.pdf)Welcome to the Projeto-CC5511---ENGENHARIA-DE-SOFTWARE wiki!
-[img](https://github.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/blob/main/Diagrama%20sem%20nome.drawio.pdf)
+# Projeto de Engenharia de Software - CC5511
+
+***
+
+**Membros do Grupo**
+
+Guilherme F de Carvalho       
+Lucas Sombra do Nascimento    
+Matheus Henrique Cucio Diogo  
+Nathalia Saori Shimokawa      
+Rafael Augusto F Assembleia   
