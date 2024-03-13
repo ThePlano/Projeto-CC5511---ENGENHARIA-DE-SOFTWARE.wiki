@@ -3,6 +3,7 @@
 ***
 
 ## Support Bridge 
+![](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/Screenshot_20240313-164605_Chrome.jpg)
 
 Na nossa plataforma, Support Bridge, estamos construindo mais do que apenas uma comunidade de apoio. Estamos construindo pontes entre pessoas de diferentes origens, habilidades e experiências, com um objetivo comum: oferecer ajuda e apoio mútuo.
 
