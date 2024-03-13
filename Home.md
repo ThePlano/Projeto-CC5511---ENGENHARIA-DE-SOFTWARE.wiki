@@ -2,7 +2,7 @@
 
 ***
 
-**Support Bridge 
+## Support Bridge 
 
 Na nossa plataforma, Support Bridge, estamos construindo mais do que apenas uma comunidade de apoio. Estamos construindo pontes entre pessoas de diferentes origens, habilidades e experiências, com um objetivo comum: oferecer ajuda e apoio mútuo.
 
