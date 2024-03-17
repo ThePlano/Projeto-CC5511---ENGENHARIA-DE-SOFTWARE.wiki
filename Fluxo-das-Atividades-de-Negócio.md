@@ -1,4 +1,10 @@
 
+
+## Cadastro
+[![](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/Cadastro.png)
+](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/Cadastro.png)
+
+
 ## Processo Geral 
 
 [![](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/geral.png)
