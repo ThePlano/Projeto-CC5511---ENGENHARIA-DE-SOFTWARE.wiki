@@ -20,7 +20,7 @@ Juntos, podemos fazer a diferença. Junte-se a nós hoje e seja parte dessa muda
 
 **Membros do Grupo**
 
-Guilherme F de Carvalho       
+Guilherme de Abreu Guimaraes
 Lucas Sombra do Nascimento    
 Matheus Henrique Cucio Diogo  
 Nathalia Saori Shimokawa      
