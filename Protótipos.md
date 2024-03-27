@@ -12,30 +12,17 @@
 |     |     |     |
 | ![Imagem 4](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/P4.png) | ![Imagem 5](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/P5.png) | ![Imagem 6](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/P6.png) |
 
-| Pagamento 1 | Pagamento 2 |
-| --- | --- |
-| ![Pagamento 1](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(5).png) | ![Pagamento 2](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(7).png) |
-
-| Pagamento 3 | Pagamento 4 |
-| --- | --- |
-| ![Pagamento 3](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(6).png) | ![Pagamento 4](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(8).png) |
-
-| Pagamento 5 | Pagamento 6 |
-| --- | --- |
-| ![Pagamento 5](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/WhatsApp%20Image%202024-03-20%20at%208.18.46%20PM.jpeg) | ![Pagamento 6](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(10).png) |
-
-| Pagamento 7 | Pagamento 8 |
-| --- | --- |
-| ![Pagamento 7](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/WhatsApp%20Image%202024-03-20%20at%208.23.07%20PM.jpeg) | ![Pagamento 8](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(11).png) |
-
-| Pagamento 9 | Pagamento 10 |
-| --- | --- |
-| ![Pagamento 9](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(12).png) | ![Pagamento 10](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(1).png) |
-
-| Pagamento 11 | Pagamento 12 |
-| --- | --- |
-| ![Pagamento 11](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(2).png) | ![Pagamento 12](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/9p%20(3).png) |
-
+| Imagem 1 | Imagem 2 | Imagem 3 |
+| --- | --- | --- |
+| ![Imagem 1](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(1).png) | ![Imagem 2](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(2).png) | ![Imagem 3](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(3).png) |
+| Imagem 4 | Imagem 5 | Imagem 6 |
+| ![Imagem 4](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(4).png) | ![Imagem 5](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(5).png) | ![Imagem 6](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(6).png) |
+| Imagem 7 | Imagem 8 | Imagem 9 |
+| ![Imagem 7](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(7).png) | ![Imagem 8](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(8).png) | ![Imagem 9](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(9).png) |
+| Imagem 10 | Imagem 11 | Imagem 12 |
+| ![Imagem 10](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(10).png) | ![Imagem 11](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(11).png) | ![Imagem 12](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(12).png) |
+| Imagem 13 |
+| ![Imagem 13](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/main/pagg%20(13).png) |
 
 
 ## Reclamação 
