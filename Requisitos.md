@@ -43,7 +43,7 @@
 | RNF06: Restrição de hardware para o app | O Aplicativo estará disponível para dispositivos Android e iOS, com versões posteriores ao Android: 9.0.0 e ao iOS: 15.7.9. Tendo disponibilidade de espaço na memória de 200 MB. Para o acesso é necessário conexão à internet.                                                                                                          |
 | RNF07: Restrição de segurança | O aplicativo terá políticas de autenticação e autorização que controlam o acesso dos usuários aos recursos do sistema, garantindo que apenas os usuários autorizados tenham acesso ao aplicativo. Haverá limitação ao acesso físico aos servidores para alguns colaboradores. O algoritmo terá sua criptografia própria e protocolo ter o protocolo de segurança PCI DSS.          |
 
-#### Stakeholders
+### Stakeholders
 
 | **Stakeholders**                   |                                                                                                                                                                                                                   |
 |------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
