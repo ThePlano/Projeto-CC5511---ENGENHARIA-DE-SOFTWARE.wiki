@@ -94,21 +94,19 @@
 ### Restrições de Software
 
 #### RNF05: Restrição de rede
-- O aplicativo terá uma largura de banda mínima necessária para suportar as operações do aplicativo.
-- O aplicativo terá um tempo máximo permitido para que os dados sejam transmitidos na rede.
-- O aplicativo terá protocolos de comunicação que serão utilizados para a troca de dados no sistema.
-- O aplicativo terá uso de medidas de segurança necessárias para proteger o aplicativo conforme PCI DSS.
+- O aplicativo terá uma largura de banda mínima necessária para suportar as operações do aplicativo e um tempo máximo permitido para que os dados sejam transmitidos na rede. Serão utilizados protocolos de comunicação para a troca de dados no sistema, e para a segurança serão utilizadas medidas necessárias para proteger o aplicativo conforme PCI DSS.
 
 #### RNF06: Restrição de hardware para o app
 - O Aplicativo estará disponível para dispositivos Android e iOS, com versões posteriores ao Android: 9.0.0 e ao iOS: 15.7.9.
-- Tendo disponibilidade de espaço na memória de 200 MB.
-- Para o acesso é necessário conexão à internet.
+Tendo disponibilidade de espaço na memória de 200 MB. Para o acesso é necessário conexão à internet.
 
 #### RNF07: Restrição de segurança
 - O aplicativo terá políticas de autenticação e autorização que controlam o acesso dos usuários aos recursos do sistema, garantindo que apenas os usuários autorizados tenham acesso ao aplicativo.
 - Haverá limitação ao acesso físico aos servidores para alguns colaboradores.
 - O algoritmo terá sua criptografia própria e protocolo ter o protocolo de segurança PCI DSS.
 ### Stakeholders:
+
+***
 
 #### Cliente:
 - **Necessidades:**
@@ -128,8 +126,6 @@
   - Estudo e resolução de casos de reclamações dos clientes.
   - Oferecimento de suporte em geral aos usuários do aplicativo.
 
-#### Gerente de projetos:
+### Desenvolvedores do aplicativo: 
 - **Necessidades:**
-  - Visão geral do aplicativo.
-  - Compreensão clara dos requisitos do projeto para transmitir aos desenvolvedores.
-  - Capacidade de utilizar o aplicativo para gerenciar o projeto.
+  - Realizam a manutenção do aplicativo e atualização de novas features.
