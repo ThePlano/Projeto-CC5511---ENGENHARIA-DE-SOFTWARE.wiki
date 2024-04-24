@@ -66,3 +66,17 @@
 | **Fluxo Principal** |1. O caso de uso começa quando o usuário decide avaliar um item<br>2. O sistema exibe o item que o usuário deseja avaliar<br>3. O usuário fornece uma pontuação para o item<br>4. O usuário pode fornecer um comentário opcional para justificar sua avaliação<br>5. O sistema registra a avaliação do usuário junto com o seu identificador |
 | **Fluxo Alternativo**<br> |A5.1 Avaliação não fornecida: se o usuário decidir não fornecer uma avaliação, o sistema registra apenas a pontuação<br>A5.2 Comentário não fornecido: se o usuário decidir não fornecer um comentário, o sistema registra apenas a pontuação e termiona o caso de uso<br>A2.1 Item não encontrado: se o item não puder ser encontrado no sistema, uma mensagem de erro é exibida e o caso de uso termina |
 | **Fluxo de Exceção**<br> |E1.1 O sistema exibe uma mensagem de erro<br>E1.2 O caso de uso é encerrado  |
+
+
+
+# UC - 08 Estudar casos de avaliação 
+
+| Identificação                                      | UC - 08 Estudar casos de avaliação                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Analisar cada caso de avaliação|
+|**Atores** <br>| Suporte|
+|**Pré-condição** <br>| Existir uma avaliação no sistema|
+|**Pós-condição** <br>| Enviar o faturamento para as partes envolvidas, prestador de serviço e a empresa|                                                   |
+|**Fluxo Principal** |1. O suporte visualiza a avaliação<br>2. O suporte estuda o caso de avaliação<br>3. O suporte libera o lucro para o prestador de serviço e o faturamento da empresa  |
+| **Fluxo Alternativo**<br> |A3.1 O suporte estuda a reclamação realizada pelo cliente<br>A3.2 O suporte decide se haverá devolução total ou parcial do dinheiro para o cliente<br>A3.3 O suporte comunica o cliente e o prestador de serviço sobre o caso de reclamação  |
+| **Fluxo de Exceção**<br> |E1.1 O cliente cancela a reclamação |
