@@ -52,3 +52,17 @@
 | **Fluxo Principal** |1. Após fechar o contrato entre cliente e prestador de serviço vai aparecer o pagamento<br>2. O cliente coloca os dados de pagamento na guia de pagamento<br>3. O sistema atualiza a página de pagamento para o cliente e o funcionário<br>4. O sistema mostra o status de pagamento para o cliente e prestador de serviço conforme as atualizações |
 | **Fluxo Alternativo**<br> |Não há |
 | **Fluxo de Exceção**<br> |E1.1 O meio de pagamento falha no pagamento<br>E1.2 O sistema deve informar que ocorreu um erro no pagamento e solicita outro meio de pagamento<br>E2.1 O meio de pagamento está incorreto<br>E2.2 O sistema deve informar que o pagamento está incorreto e que o cliente deve revisar os dados do pagamento<br>E2.3 O cliente edita os dados do pagamento<br>E2.4 Retorno para o fluxo principal |
+
+
+
+# UC - 07 Avaliar 
+
+| Identificação                                      | UC - 07 Avaliar                                                                                                               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Avaliar um item específico|
+|**Atores** <br>| Cliente|
+|**Pré-condição** <br>| 1. O usuário deve estar logado no sistema<br>2. O item a ser avaliado deve existir no sistema|
+|**Pós-condição** <br>| 1. A avaliação do item é registrada no sistema, associada ao usuário que a forneceu<br>2. A média das avaliações pode ser atualizada para refletir a nova avaliação do item|                                                   |
+| **Fluxo Principal** |1. O caso de uso começa quando o usuário decide avaliar um item<br>2. O sistema exibe o item que o usuário deseja avaliar<br>3. O usuário fornece uma pontuação para o item<br>4. O usuário pode fornecer um comentário opcional para justificar sua avaliação<br>5. O sistema registra a avaliação do usuário junto com o seu identificador |
+| **Fluxo Alternativo**<br> |A5.1 Avaliação não fornecida: se o usuário decidir não fornecer uma avaliação, o sistema registra apenas a pontuação<br>A5.2 Comentário não fornecido: se o usuário decidir não fornecer um comentário, o sistema registra apenas a pontuação e termiona o caso de uso<br>A2.1 Item não encontrado: se o item não puder ser encontrado no sistema, uma mensagem de erro é exibida e o caso de uso termina |
+| **Fluxo de Exceção**<br> |E1.1 O sistema exibe uma mensagem de erro<br>E1.2 O caso de uso é encerrado  |
