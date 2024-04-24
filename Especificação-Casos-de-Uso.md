@@ -12,17 +12,16 @@
 
 
 
-# UC - 01 Realizar cadastro 
-
-| Identificação                                      | UC - 01 Realizar cadastro                                                                                                               |
+# UC - 02 Logar
+| Identificação                                      | UC - 02 Logar                                                                                                              |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-|**Função** <br>| Realizar cadastro na plataforma|
-|**Atores** <br>| Cliente e Prestador de serviço|
-|**Pré-condição** <br>| Não há|
-|**Pós-condição** <br>| Armazenamento dos dados dos usuários, concedendo acesso a plataforma|                                                   |
-| **Fluxo Principal** |1. O Cliente ou o Prestador de Serviço, adentra a seção de cadastramento<br>2. O sistema irá requisitar os dados do usuário (E-mail, nome, senha, CPF)<br>3. O sistema pede dados específicos do tipo de usuário (Prestador de Serviço ou Cliente)<br>4. O Cliente ou Prestador preenche o formulário de Perfil<br>5. O Sistema valida e armazena os dados do usuário<br>6. O Sistema envia uma solicitação de verificação no e-mail do usuário<br>7. O usuário verifica a solicitação no e-mail<br> 8. O Sistema recebe a resposta da verificação e confirma o cadastramento do usuário |
-| **Fluxo Alternativo**<br> |2a1.1 Usuário informa dados a partir da conta do Google<br>2a1.2 Retorna ao passo 2 do fluxo principal |
-| **Fluxo de Exceção**<br> |4e1.1. O usuário não finaliza o preenchimento das caixas de texto de acordo com o requisitado<br>4e1.2. O Sistema informa que os dados não foram completamente preenchidos<br>4e1.3. Retorna ao passo 2 do Fluxo Principal<br>5e1.1. O Cliente preenche dados incorretos (e-mail inexistente e/ou senha muito fraca)<br>5e1.2. O Sistema informa que os dados do cliente não condizem com o requerido<br>5e1.3. O Cliente corrige os dados<br>5e1.4. Retorna ao passo 4 do Fluxo Principal  |
+|**Função** <br>| Logar na plataforma|
+|**Atores** <br>| Cliente e Prestador de Serviço|
+|**Pré-condição** <br>| Possuir um cadastro|
+|**Pós-condição** <br>| O usuário tem acesso aos seus dados pessoais|                                                   |
+| **Fluxo Principal** |1. O usuário acessa a página de login da plataforma<br>2. O sistema informa as opções de acesso<br>3. O usuário informa seus dados (E-mail e senha)<br>4. O sistema verifica as credenciais apresentadas e concede acesso ao cliente |
+| **Fluxo Alternativo**<br> |3a1.1. O usuário acessa a área de cadastro<br>3a1.2. Extensão para o caso de uso UC-01 Realizar Cadastro<br>3a1.3. Retornar ao passo 3 do Fluxo Principal<br>3a2.1. O usuário acessa com a conta do Google<br>3a2.2. Retornar ao passo 4 do Fluxo Principal |
+| **Fluxo de Exceção**<br> |4e1. O Sistema informa que as credenciais estão erradas<br>4e1.1.1. O usuário corrige os dados das credenciais<br>4e1.1.2. Retornar ao passo 4 do Fluxo Principal<br>4e1.2.1. O usuário continua informando as credenciais erradas<br>4e1.2.2. O Sistema apresenta uma etapa de verificação humana ao cliente  |
 
 
 
