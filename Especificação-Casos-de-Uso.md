@@ -8,8 +8,8 @@
 |**Pré-condição** <br>| Estar logado na sua conta|
 |**Pós-condição** <br>| Mandar uma proposta para o prestador de serviço|                                                   |
 | **Fluxo Principal** |1. O cliente coloca as características físicas que deseja para um prestador de serviço<br>2. O cliente coloca a data na qual o serviço deverá ser realizado<br>3. O cliente coloca o horário no qual o serviço deverá ser realizado<br>4. O sistema faz uma busca no banco de dados pelo perfil escolhido pelo cliente<br>5. O sistema mostra as opções de prestador de serviço<br>6. O cliente seleciona um prestador de serviço para enviar uma proposta |
-| **Fluxo Alternativo**<br> |1. O cliente busca pelo nome do prestador de serviço                                                            |
-| **Fluxo de Exceção**<br> |1. O sistema não encontra nenhum prestador de serviço com as características selecionadas pelo cliente           |
+| **Fluxo Alternativo**<br> |A1.1 O cliente busca pelo nome do prestador de serviço                                                            |
+| **Fluxo de Exceção**<br> |E1.1 O sistema não encontra nenhum prestador de serviço com as características selecionadas pelo cliente           |
 
 
 
@@ -18,9 +18,37 @@
 | Identificação                                      | UC - 04 Solicitar proposta                                                                                                               |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 |**Função** <br>| Gerar uma proposta para o prestador de serviço|
-|**Atores** <br>| Cliente/Prestador de serviço|
+|**Atores** <br>| Cliente e prestador de serviço|
 |**Pré-condição** <br>| Ter pesquisado e escolhido um prestador de serviço|
 |**Pós-condição** <br>| Fazer o pagamento para a realização do serviço|                                                   |
 | **Fluxo Principal** |1. O prestador de serviço recebe uma mensagem de disponibilidade com a data e horário do serviço a ser realizado<br>2. O prestador de serviço coloca que está disponível<br>3. O sistema permite que o cliente faça uma proposta para o prestador de serviço<br>4. O cliente escreve uma proposta para o prestador de serviço na caixa de texto<br>5. O cliente insere o valor proposto para o serviço<br>6. O sistema envia a proposta para o prestador de serviço<br>7. O prestador de serviço recebe a proposta e o valor proposto<br>8. O prestador de serviço aceita a proposta<br>9. O cliente e o prestador de serviço podem acessar o chat para conversar |
-| **Fluxo Alternativo**<br> |1.1 O prestador de serviço coloca que não está disponível<br>1.2 O cliente busca por outro prestador de serviço e faz novamente o processo de pesquisar por um prestador de serviço (UC - 03)<br>2.1 O prestador de serviço não aceita a proposta<br>2.2 O cliente refaz a proposta para o prestador de serviço<br>2.3 O prestador de serviço aceita ou não a proposta |
-| **Fluxo de Exceção**<br> |1. Nenhum prestador de serviço aceita a proposta do cliente |
+| **Fluxo Alternativo**<br> |A1.1 O prestador de serviço coloca que não está disponível<br>A1.2 O cliente busca por outro prestador de serviço e faz novamente o processo de pesquisar por um prestador de serviço (UC - 03)<br>A2.1 O prestador de serviço não aceita a proposta<br>A2.2 O cliente refaz a proposta para o prestador de serviço<br>A2.3 O prestador de serviço aceita ou não a proposta |
+| **Fluxo de Exceção**<br> |E1.1 Nenhum prestador de serviço aceita a proposta do cliente |
+
+
+
+# UC - 05 Visualizar status 
+
+| Identificação                                      | UC - 05 Visualizar status                                                                                                             |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Visualizar status de pagamento|
+|**Atores** <br>| Cliente e prestador de serviço|
+|**Pré-condição** <br>| O cliente e o prestador de serviço devem estar logados|
+|**Pós-condição** <br>| O cliente e o prestador de serviço devem ter acesso aos dados sobre o andamento do pagamento|                                                   |
+| **Fluxo Principal** |1. O cliente acessa página status do aplicativo |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |Não há |
+
+
+
+# UC - 06 Pagar
+
+| Identificação                                      | UC - 06 Pagar                                                                                                             |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+|**Função** <br>| Pagamento do serviço|
+|**Atores** <br>| Cliente|
+|**Pré-condição** <br>| O cliente deve estar logado|
+|**Pós-condição** <br>| O processamento do pagamento aparecerá no visualizar status, mostrando se o pagamento ocorreu com sucesso até o prestador de serviço|                                                   |
+| **Fluxo Principal** |1. Após fechar o contrato entre cliente e prestador de serviço vai aparecer o pagamento<br>2. O cliente coloca os dados de pagamento na guia de pagamento<br>3. O sistema atualiza a página de pagamento para o cliente e o funcionário<br>4. O sistema mostra o status de pagamento para o cliente e prestador de serviço conforme as atualizações |
+| **Fluxo Alternativo**<br> |Não há |
+| **Fluxo de Exceção**<br> |E1.1 O meio de pagamento falha no pagamento<br>E1.2 O sistema deve informar que ocorreu um erro no pagamento e solicita outro meio de pagamento<br>E2.1 O meio de pagamento está incorreto<br>E2.2 O sistema deve informar que o pagamento está incorreto e que o cliente deve revisar os dados do pagamento<br>E2.3 O cliente edita os dados do pagamento<br>E2.4 Retorno para o fluxo principal |
