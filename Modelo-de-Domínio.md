@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/ThePlano/Projeto-CC5511---ENGENHARIA-DE-SOFTWARE/db8fa041c5427380f2a502425894bfcfc47157f3/modelo-dominio.png)
