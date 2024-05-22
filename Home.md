@@ -20,8 +20,8 @@ Juntos, podemos fazer a diferença. Junte-se a nós hoje e seja parte dessa muda
 
 **Membros do Grupo**
 
-Guilherme de Abreu Guimaraes
-Lucas Sombra do Nascimento    
-Matheus Henrique Cucio Diogo  
-Nathalia Saori Shimokawa      
-Rafael Augusto F Assembleia   
+- Guilherme de Abreu Guimaraes
+- Lucas Sombra do Nascimento    
+- Matheus Henrique Cucio Diogo  
+- Nathalia Saori Shimokawa      
+- Rafael Augusto F Assembleia   
